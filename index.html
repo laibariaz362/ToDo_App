@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo_App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Smart Todo App</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <img src="assets/logo.png" alt="Logo">
+                <h1>Smart Todo App</h1>
+            </div>
+        </header>
+
+        <!-- Main Container -->
+        <main class="container">
+
+            <!-- Search -->
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="🔍 Search tasks...">
+            </div>
+
+            <!-- Add Task -->
+            <div class="input-box">
+                <input type="text" id="task-input" placeholder="Enter a new task...">
+
+                <select id="priority">
+                    <option value="Low">🟢 Low</option>
+                    <option value="Medium">🟡 Medium</option>
+                    <option value="High">🔴 High</option>
+                </select>
+
+                <input type="date" id="due-date">
+
+                <button id="add-btn">Add Task</button>
+            </div>
+
+            <!-- Filters -->
+            <div class="filters">
+                <button id="all-btn">All</button>
+                <button id="completed-btn">Completed</button>
+                <button id="pending-btn">Pending</button>
+            </div>
+
+            <!-- Task List -->
+            <ul id="task-list">
+
+                <!-- JavaScript will add tasks here -->
+
+            </ul>
+
+            <!-- Empty State -->
+            <div id="empty-state">
+                <h2>📋</h2>
+                <p>No Tasks Yet</p>
+                <small>Start adding your first task.</small>
+            </div>
+
+            <!-- Statistics -->
+            <div class="stats">
+
+                <div class="stat-box">
+                    <h3>Total</h3>
+                    <span id="total-task">0</span>
+                </div>
+
+                <div class="stat-box">
+                    <h3>Completed</h3>
+                    <span id="completed-task">0</span>
+                </div>
+
+                <div class="stat-box">
+                    <h3>Pending</h3>
+                    <span id="pending-task">0</span>
+                </div>
+
+            </div>
+
+            <!-- Clear Button -->
+            <div class="actions">
+                <button id="clear-btn">
+                    Clear Completed Tasks
+                </button>
+            </div>
+
+        </main>
+
+        <script src="script.js"></script>
+
+    </body>
+
+    </html>
+</body>
+
+</html>
